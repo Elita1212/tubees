@@ -1,0 +1,46 @@
+@import url('global.css');
+
+/* ===== HALAMAN DALAM: mentor, sesi, materi, online ===== */
+.halaman-dalam { max-width: 1000px; margin: 0 auto; padding: 28px; color: var(--teks); }
+.halaman-dalam h2 { font-size: 1.6rem; margin: 14px 0 18px; color: var(--nav); }
+.kembali { display: inline-block; font-weight: 700; font-size: .8rem; color: var(--nav); }
+.kembali:hover { text-decoration: underline; }
+
+.kolom-cari {
+    width: 100%;
+    max-width: 420px;
+    height: 38px;
+    margin-bottom: 20px;
+    background: #fff;
+    color: #111;
+    border: 2px solid var(--nav);
+    border-radius: 12px;
+    padding: 0 14px;
+    font-family: inherit;
+    font-size: .85rem;
+    outline: none;
+}
+.kolom-cari:focus { border-color: var(--nav-hover); }
+
+.grid-info { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.kartu-info { background: var(--panel); border: 2px solid var(--nav); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+.kartu-info h3 { font-size: 1rem; color: var(--nav); }
+.kartu-info .sub { font-size: .75rem; color: #333; }
+.chip-topik { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip-topik span { background: var(--nav); color: #fff; border-radius: 999px; padding: 3px 10px; font-size: .68rem; }
+
+.btn-kecil {
+    margin-top: auto;
+    align-self: flex-start;
+    background: var(--nav);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 7px 18px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: .72rem;
+    cursor: pointer;
+    transition: transform .15s, background .2s;
+}
+.btn-kecil:hover { background: var(--nav-hover); transform: translateY(-1px); }

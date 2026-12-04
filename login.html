@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Teman Ajar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <div class="auth">
+        <div class="sisi">
+            <form class="kartu kartu-login" id="formLogin" action="proses_login.php" method="POST">
+                <a href="index.html" class="kembali-kartu">&larr; Kembali ke Beranda</a>
+                <div class="header-login">
+                    <span class="ikon-masuk" aria-hidden="true">➡️</span>
+                    <h1>WELCOME</h1>
+                </div>
+
+                <div class="baris-input-ikon">
+                    <span class="ikon-input" aria-hidden="true">👤</span>
+                    <input type="text" name="username" placeholder="USERNAME" aria-label="Username" required autocomplete="username">
+                </div>
+
+                <div class="baris-input-ikon">
+                    <span class="ikon-input" aria-hidden="true">🔒</span>
+                    <input type="password" name="password" placeholder="PASSWORD" aria-label="Password" required autocomplete="current-password">
+                </div>
+
+                <div class="tautan-lupa">Lupa Password? <a href="resetpw.html">KLIK DISINI</a></div>
+
+                <button type="submit" class="tombol-hitam-kapsul">LOGIN</button>
+
+                <div class="tautan-bawah-baru">Belum punya akun? <a href="daftar.html">KLIK DISINI</a></div>
+
+                <div class="pesan" id="pesanLogin"></div>
+            </form>
+        </div>
+
+        <div class="sisi-logo">
+            <a href="index.html" aria-label="Teman Ajar">
+                <img src="logotemanajar.jpeg" alt="Teman Ajar" class="logo-auth">
+            </a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

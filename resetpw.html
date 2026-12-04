@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Password - Teman Ajar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <div class="auth auth-reset">
+        <div class="latar-logo-reset" aria-hidden="true">
+            <img src="logotemanajar.jpeg" alt="">
+            <img src="logotemanajar.jpeg" alt="">
+        </div>
+
+        <form class="kartu kartu-reset" id="formReset" action="proses_reset.php" method="POST">
+            <a href="login.html" class="kembali-kartu">&larr; Kembali ke Login</a>
+
+            <div class="header-reset">
+                <span class="ikon-reset">↩️</span>
+                <h1>RESET PASSWORD</h1>
+            </div>
+
+            <div class="baris-input-ikon">
+                <span class="ikon-input">🔒</span>
+                <input type="password" id="passwordBaru" name="password" placeholder="PASSWORD" required autocomplete="new-password">
+            </div>
+
+            <div class="baris-input-ikon">
+                <span class="ikon-input">🔒</span>
+                <input type="password" id="konfirmasiPassword" name="konfirmasi_password" placeholder="KONFIRMASI PASSWORD" required autocomplete="new-password">
+            </div>
+
+            <button type="submit" class="tombol-hitam-kapsul tombol-ganti">GANTI</button>
+
+            <div class="pesan" id="pesanReset"></div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

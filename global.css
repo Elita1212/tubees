@@ -1,0 +1,41 @@
+/* ===== GLOBAL STYLES & VARIABLES (DISAMAKAN DENGAN FIGMA) ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Warna hijau tua pekat navbar & teks judul sesuai Figma */
+    --nav: #164E43;
+    --nav-hover: #0F3830;
+    
+    /* Warna background gradient hijau mint halaman */
+    --mint-atas: #58C498;
+    --mint-bawah: #E4F5EE;
+    
+    /* Warna auth / halaman login */
+    --auth-atas: #58C498;
+    --auth-bawah: #E4F5EE;
+    
+    /* Warna kotak kartu & panel fitur bawah sesuai Figma */
+    --kartu: #E4F5EE;
+    --input: #FFFFFF;
+    --panel: #EAEFEF; 
+    
+    --judul: #164E43;
+    --teks: #111111;
+    --font-judul: "Plus Jakarta Sans", "Chakra Petch", sans-serif;
+}
+
+body {
+    font-family: var(--font-judul);
+    min-height: 100vh;
+    color: var(--teks);
+    background: linear-gradient(to bottom, var(--mint-atas) 0%, var(--mint-bawah) 100%) fixed !important;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}

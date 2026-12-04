@@ -1,0 +1,288 @@
+@import url('global.css');
+
+/* ===== TOMBOL & PESAN ===== */
+.tombol-hitam,
+.tombol-hitam-kapsul {
+    display: block;
+    width: 100%;
+    border: none;
+    background: #000;
+    color: #fff;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform .15s, background .2s;
+}
+.tombol-hitam:hover,
+.tombol-hitam-kapsul:hover { background: #222; transform: translateY(-1px); }
+.tombol-hitam { height: 38px; margin-top: 22px; border-radius: 14px; font-size: .75rem; letter-spacing: 1px; }
+.tombol-hitam-kapsul { height: 42px; margin-top: 12px; border-radius: 999px; font-size: .8rem; letter-spacing: 1.5px; }
+
+.pesan { margin-top: 14px; min-height: 1.2em; text-align: center; font-size: .78rem; font-weight: 600; }
+.pesan.error { color: #b3261e; }
+.pesan.sukses { color: var(--nav); }
+.tautan-bawah { margin-top: 14px; text-align: center; font-size: .75rem; }
+.tautan-bawah a { font-weight: 700; text-decoration: underline; color: var(--nav); }
+
+/* ===== LAYOUT & KARTU FORM ===== */
+.auth {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px 32px;
+    gap: 32px;
+    background: linear-gradient(to bottom, var(--auth-atas) 0%, var(--auth-bawah) 100%);
+    position: relative;
+}
+
+.auth::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 5%;
+    bottom: 5%;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.6);
+    transform: translateX(-50%);
+}
+
+.sisi-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.sisi-logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-auth {
+    width: min(360px, 85%);
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    mix-blend-mode: multiply;
+}
+
+.auth .sisi {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.kartu {
+    background: var(--kartu);
+    border: 2px solid var(--nav);
+    border-radius: 18px;
+    padding: 28px 32px 32px;
+    width: min(440px, 100%);
+}
+
+.kartu h1 {
+    text-align: center;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 26px;
+    color: var(--nav);
+}
+
+.kembali-kartu {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: .75rem;
+    font-weight: 700;
+    color: var(--nav);
+}
+
+.kembali-kartu:hover { text-decoration: underline; }
+
+/* ===== KHUSUS daftar.html ===== */
+.baris {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.baris label {
+    font-size: .75rem;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 8px;
+    color: var(--teks);
+}
+
+.baris input {
+    background: var(--input);
+    border: 2px solid #ccc;
+    border-radius: 14px;
+    height: 36px;
+    padding: 0 12px;
+    font-family: inherit;
+    font-size: .85rem;
+    outline: none;
+    transition: border-color .2s;
+}
+
+.baris input:focus { border-color: var(--nav); }
+
+/* ===== KHUSUS login.html ===== */
+.kartu-login {
+    border-radius: 20px;
+    padding: 28px 32px 32px;
+    width: min(380px, 100%);
+}
+
+.header-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 24px;
+    color: var(--nav);
+}
+
+.ikon-masuk { font-size: 2.5rem; margin-bottom: 8px; }
+
+.header-login h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0;
+    color: var(--nav);
+}
+
+.baris-input-ikon {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border: 2px solid #ccc;
+    border-radius: 999px;
+    height: 42px;
+    padding: 0 16px;
+    margin-bottom: 16px;
+    color: var(--teks);
+}
+
+.baris-input-ikon:focus-within {
+    border-color: var(--nav);
+}
+
+.ikon-input {
+    display: flex;
+    align-items: center;
+    margin-right: 12px;
+}
+
+.baris-input-ikon input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--teks);
+    width: 100%;
+    font-family: inherit;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.baris-input-ikon input::placeholder {
+    color: #888;
+    font-weight: 500;
+}
+
+.tautan-lupa {
+    text-align: center;
+    font-size: .75rem;
+    font-weight: 600;
+    margin: 8px 0 16px;
+    color: var(--teks);
+}
+
+.tautan-lupa a, .tautan-bawah-baru a {
+    color: #0088cc;
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+.tautan-bawah-baru {
+    text-align: center;
+    font-size: .78rem;
+    font-weight: 600;
+    margin-top: 18px;
+    color: var(--teks);
+}
+
+/* ===== KHUSUS resetpw.html ===== */
+.auth-reset {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.auth-reset::before { display: none; }
+
+.latar-logo-reset {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    pointer-events: none;
+}
+
+.latar-logo-reset img {
+    width: min(360px, 85%);
+    height: auto;
+    mix-blend-mode: multiply;
+    
+}
+
+.kartu-reset {
+    position: relative;
+    z-index: 1;
+    width: min(380px, 100%);
+    border-radius: 20px;
+    padding: 28px 32px 36px;
+}
+
+.header-reset {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 12px 0 32px;
+}
+
+.ikon-reset { font-size: 1.6rem; line-height: 1; }
+
+.header-reset h1 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0;
+    color: var(--nav);
+}
+
+.tombol-ganti { margin-top: 28px; }
+
+@media (max-width: 800px) {
+    .auth { grid-template-columns: 1fr; padding: 24px 16px; gap: 16px; }
+    .auth::before { display: none; }
+    .sisi-logo { display: none; }
+    .latar-logo-reset { grid-template-columns: 1fr; }
+    .latar-logo-reset img:last-child { display: none; }
+}
+
+@media (max-width: 480px) {
+    .kartu { padding: 22px 20px 26px; }
+    .kartu h1 { font-size: 1.6rem; margin-bottom: 20px; }
+    .baris { grid-template-columns: 78px 1fr; gap: 6px; }
+    .baris label { padding-right: 4px; }
+}
